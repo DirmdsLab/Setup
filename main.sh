@@ -64,6 +64,11 @@ case "$OS_ID" in
                         echo ""
                         echo "cd ~/Configuration-NixOS/NixOs"
                         echo "./setup.sh"
+                        echo ""
+                        echo "Run setup.sh in Hyprland to continue:"
+                        echo ""
+                        echo "cd ~/Configuration-NixOS/Hyprland"
+                        echo "./setup.sh"
                         echo "========================================"
                         ;;
 
