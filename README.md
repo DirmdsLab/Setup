@@ -14,5 +14,5 @@ chmod +x main.sh
 Run the following batch file:
 
 ```cmd
-main.bat
+win.bat
 ```
